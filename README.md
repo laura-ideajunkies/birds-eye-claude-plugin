@@ -51,7 +51,7 @@ You can also define several `.theme-*` classes in one custom file (say, one per 
 ## Install
 
 ```
-/plugin marketplace add laura-ideajunkies/birds-eye-claude-plugin
+/plugin marketplace add https://github.com/laura-ideajunkies/birds-eye-claude-plugin
 /plugin install birds-eye@birds-eye
 ```
 
