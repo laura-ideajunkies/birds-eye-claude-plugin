@@ -1,0 +1,22 @@
+{
+  "name": "birds-eye",
+  "owner": {
+    "name": "Laura Richards / Idea Junkies",
+    "url": "https://github.com/laura-ideajunkies"
+  },
+  "description": "Visual maps for agent coding sessions - product maps, feature zooms, plan timelines, dated snapshots.",
+  "plugins": [
+    {
+      "name": "birds-eye",
+      "source": "./",
+      "description": "Whole-product and feature maps with a you-are-here strip, plan views, status overlays, decision pins and dated screenshots. Monochrome by default, restyled by an optional user stylesheet.",
+      "version": "0.1.0",
+      "keywords": [
+        "visual",
+        "mermaid",
+        "product-map",
+        "planning"
+      ]
+    }
+  ]
+}

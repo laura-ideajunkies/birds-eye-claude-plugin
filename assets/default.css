@@ -1,0 +1,113 @@
+/* birds-eye default styles - minimalist monochrome.
+   Used when no custom stylesheet is present. To restyle, see the README:
+   drop a custom.css into docs/maps/ in your repo (or ~/.claude/birds-eye.css
+   globally) overriding the variables below. */
+
+:root {
+  --bg: #FFFFFF;
+  --surface: #F6F6F6;
+  --text: #111111;
+  --text-secondary: #6B6B6B;
+  --accent-a: #111111;         /* rules, highlights */
+  --accent-b: #111111;         /* breadcrumb underline, pin border */
+  --rule: #E5E5E5;
+  --gradient: none;
+  --annotation-font: Georgia, 'Times New Roman', serif;
+
+  /* Status colours - functional, kept even in monochrome so overlays read */
+  --status-done: #34D399;
+  --status-progress: #F2B441;
+  --status-todo: #B0B0B0;
+  --status-blocked: #DC2626;
+}
+
+body {
+  background: var(--bg);
+  color: var(--text);
+  font-family: 'Inter', Helvetica, Arial, 'Liberation Sans', sans-serif;
+  margin: 0;
+  padding: 2.5rem clamp(1.5rem, 5vw, 4rem);
+}
+
+h1, h2 {
+  font-family: 'Inter SemiBold', 'Inter', Helvetica, Arial, sans-serif;
+  letter-spacing: -0.01em;
+  margin: 0 0 0.35em;
+}
+
+.map-header { margin-bottom: 2rem; }
+.map-header .rule {
+  height: 2px;
+  width: 120px;
+  background: var(--gradient, var(--accent-a));
+  margin-top: 0.6rem;
+}
+.map-header .rule:not([style]) { background: var(--accent-a); }
+
+.subtitle { color: var(--text-secondary); font-size: 0.95rem; margin: 0; }
+
+/* You-are-here breadcrumb strip for feature-level maps */
+.you-are-here {
+  display: flex;
+  gap: 0.5rem;
+  align-items: center;
+  flex-wrap: wrap;
+  font-size: 0.85rem;
+  color: var(--text-secondary);
+  background: var(--surface);
+  border: 1px solid var(--rule);
+  border-radius: 8px;
+  padding: 0.6rem 1rem;
+  margin-bottom: 1.5rem;
+}
+.you-are-here .here {
+  color: var(--text);
+  font-weight: 600;
+  border-bottom: 2px solid var(--accent-b);
+}
+
+/* Legend */
+.legend {
+  display: flex;
+  gap: 1.25rem;
+  flex-wrap: wrap;
+  font-size: 0.8rem;
+  color: var(--text-secondary);
+  margin: 1.25rem 0;
+}
+.legend .swatch {
+  display: inline-block;
+  width: 10px; height: 10px;
+  border-radius: 50%;
+  margin-right: 0.4rem;
+}
+
+/* Decision pins */
+.decision-pin {
+  font-family: var(--annotation-font);
+  font-style: italic;
+  font-size: 1rem;
+  color: var(--text);
+  background: var(--surface);
+  border-left: 3px solid var(--accent-b);
+  border-radius: 0 6px 6px 0;
+  padding: 0.5rem 0.9rem;
+  margin: 0.5rem 0;
+  max-width: 46ch;
+}
+.decision-pin .date { color: var(--text-secondary); font-size: 0.75rem; font-family: 'Inter', sans-serif; font-style: normal; display: block; }
+
+/* Plan view step list */
+.step {
+  border: 1px solid var(--rule);
+  border-radius: 8px;
+  padding: 0.7rem 1rem;
+  margin: 0.5rem 0;
+  background: var(--surface);
+}
+.step.done { border-left: 4px solid var(--status-done); }
+.step.progress { border-left: 4px solid var(--status-progress); }
+.step.todo { border-left: 4px solid var(--status-todo); }
+.step.blocked { border-left: 4px solid var(--status-blocked); }
+
+.mermaid { margin: 1.5rem 0; }

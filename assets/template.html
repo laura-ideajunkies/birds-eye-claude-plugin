@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<!-- birds-eye map template.
+     Replace: {{THEME_CLASS}} (a theme class from the custom stylesheet, or empty),
+     {{TITLE}}, {{SUBTITLE}}, {{BREADCRUMB}} (omit the div for product-level maps),
+     {{STYLES}} (inline the active stylesheet - see the mapping skill's Styling section),
+     {{MERMAID_THEME_VARS}} (see mapping skill), {{BODY}} (mermaid blocks, legend,
+     decision pins, plan steps). Keep the file self-contained apart from the
+     mermaid CDN script. -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>{{TITLE}}</title>
+<style>
+{{STYLES}}
+</style>
+</head>
+<body class="{{THEME_CLASS}}">
+
+<div class="map-header">
+  <h1>{{TITLE}}</h1>
+  <p class="subtitle">{{SUBTITLE}}</p>
+  <div class="rule"></div>
+</div>
+
+{{BREADCRUMB}}
+
+{{BODY}}
+
+<script type="module">
+  import mermaid from 'https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs';
+  mermaid.initialize({
+    startOnLoad: true,
+    theme: 'base',
+    themeVariables: {{MERMAID_THEME_VARS}}
+  });
+</script>
+</body>
+</html>

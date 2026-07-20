@@ -1,0 +1,18 @@
+{
+  "name": "birds-eye",
+  "description": "Visual maps for coding sessions and product thinking. Whole-product maps, feature zoom with a you-are-here strip, plan views with timelines and dependencies, status overlays, decision pins and dated snapshots - rendered as branded local HTML that opens in the browser.",
+  "version": "0.1.0",
+  "author": {
+    "name": "Laura Richards / Idea Junkies",
+    "url": "https://github.com/laura-ideajunkies"
+  },
+  "license": "MIT",
+  "keywords": [
+    "visual",
+    "mermaid",
+    "product-map",
+    "planning",
+    "diagrams"
+  ],
+  "repository": "https://github.com/laura-ideajunkies/birds-eye-claude-plugin"
+}
